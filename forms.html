@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro</title>
+</head>
+
+<body>
+
+    <h1>Formulário de Cadastro</h1>
+    
+
+        
+        <form action="/submit" method="post">
+        <fieldset>
+        <legend>Crie sua Conta</legend>
+        
+            <label for="name">Nome:</label><br>
+            <input type="text" id="name" name="name" required><br><br>
+
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" placeholder="xxxx@gmail.com" required><br><br>
+
+            <label for="senha">Senha (mínimo 8 caracteres):</label><br>
+            <input type="password" id="senha" name="senha" minlength="8" required><br><br>
+
+            <b>Genero</b><br>
+            <input type="radio" id="masculino" name="genero" value="masculino">
+            <label for="masculino">Masculino</label>
+            <input type="radio" id="feminino" name="genero" value="feminino">
+            <label for="feminino">Feminino</label>
+            <input type="radio" id="outro" name="genero" value="outro">
+            <label for="outro">Outro</label><br><br>
+
+            <label for="bio">Biografia:</label><br>
+            <textarea id="bio" name="bio" rows="4" cols="50" placeholder="Conte um pouco sobre você: "></textarea><br>
+
+            <input type="checkbox" id="termos" name="termos" required>
+            <label for="termos">Eu concordo com os termos e condições</label><br><br><br>
+
+
+        </fieldset>
+    
+            <button type="submit">Enviar</button>
+            <button type="reset">Limpar</button>
+
+        </form>
+
+    
+</body>
+
+</html>
